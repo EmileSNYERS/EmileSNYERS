@@ -48,6 +48,9 @@ Mes outils grand public sont conçus dans une démarche de partage : gratuits, s
 | Conception et impression 3D | Fusion 360, Blender, Bambu Studio, impression FFF |
 | Formation et expérimentations | Java, JDBC, JUnit, Windows Server, Linux/Nginx, GLPI |
 
+Et bien plus de sites J'ai 30 domaines
+
+
 Je suis diplômé **TSTN à l'IPI depuis 2024**, après une formation en alternance chez Kellal Maintenance. Je continue à approfondir le développement web par la pratique. Pour plusieurs projets, j'utilise des assistants IA, notamment ChatGPT et Claude, pour m'aider à concevoir, écrire et corriger le code. Je définis les besoins et j'assure les essais, les adaptations et la mise en ligne.
 
 J’aime aussi partager ce que je découvre. Plusieurs de mes sites proposent des outils gratuits, sans publicité. Avec mon frère Léon, enseignant, je participe également à la création de ressources pédagogiques. Pouvoir rendre service avec quelque chose que j’ai contribué à construire, c’est une vraie motivation.
