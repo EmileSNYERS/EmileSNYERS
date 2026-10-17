@@ -83,5 +83,6 @@ J'ai ouvert un site web pour vendre des impressions 3D [emile3D](https://emile3d
 
 https://emile3d.fr/images/atelier-01.jpg
 
-Présentation actualisée le **14 octobre 2026**, avec l'aide d'une IA, à partir de mon parcours, de mes documents et de mes projets publics.
+Présentation actualisée le **17 octobre 2026**, avec l'aide d'une IA, à partir de mon parcours, de mes documents et de mes projets publics.
+
 
