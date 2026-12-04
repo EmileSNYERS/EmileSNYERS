@@ -66,7 +66,7 @@ J’aime aussi partager ce que je découvre. Plusieurs de mes sites proposent de
 Les conditions de réutilisation figurent dans chaque ressource ou modèle.
 
 ## 🎨 Ce qui m'intéresse
-
+ 
 Le nucléaire, la conception 3D, les interfaces rétro et la science-fiction occupent une place importante dans mes projets. J'aime aussi les voyages, la photographie et le partage de connaissances. Ce qui me motive : voir une idée devenir un outil que quelqu'un peut réellement utiliser.
 
 ---
@@ -86,6 +86,8 @@ J'ai ouvert un site web pour vendre des impressions 3D [emile3D](https://emile3d
 
 https://emile3d.fr/images/atelier-01.jpg
 
-Présentation actualisée le **17 octobre 2026**, avec l'aide d'une IA, à partir de mon parcours, de mes documents et de mes projets publics.
+---
+ 
+Présentation mise à jour le **4 décembre 2026**, avec l'aide d'une IA, à partir de mon parcours, de mes documents et de mes projets publics.
 
 
