@@ -88,6 +88,6 @@ https://emile3d.fr/images/atelier-01.jpg
 
 ---
  
-Présentation mise à jour le **4 décembre 2026**, avec l'aide d'une IA, à partir de mon parcours, de mes documents et de mes projets publics.
+Présentation mise à jour le **5 décembre 2026**, avec l'aide d'une IA, à partir de mon parcours, de mes documents et de mes projets publics.
 
 
