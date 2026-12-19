@@ -82,9 +82,15 @@ CPU : RAYEN 7 My RAM : 64 GO DDR4 3600MZ GPU : NIVEDA 3060 DISQUE : 1000 GO NVME
 **Mon serveur**
 
 HP EliteDesk 800 G2 SFF
-Processeur : Intel(R) Core(TM) i7-6700 CPU @ 3.40GHz (8 threads), 
+
+Processeur : Intel(R) Core(TM) i7-6700 CPU @ 3.40GHz (8 threads)
+
 Mémoire : 32 Go DDR4 (32768 MB)
-Stockage : SSD 512 Go, SMART correct
+
+Stockage : 
+SSD 512 Go, SMART correct
+HDD 4000 Go
+
 Clé USB : 8 Go
 
 ### 
