@@ -70,10 +70,23 @@ Les conditions de réutilisation figurent dans chaque ressource ou modèle.
 Le nucléaire, la conception 3D, les interfaces rétro et la science-fiction occupent une place importante dans mes projets. J'aime aussi les voyages, la photographie et le partage de connaissances. Ce qui me motive : voir une idée devenir un outil que quelqu'un peut réellement utiliser.
 
 ---
-Mon Poste
+## Mon Poste
 !cette page est en cours de construction! [02/08/2024] Projet mis en pause jusqu'à [12/12/2025]
 
+### A Vaulx-enVelin :
+**Mon poste de travail**
 CPU : RAYEN 7 My RAM : 64 GO DDR4 3600MZ GPU : NIVEDA 3060 DISQUE : 1000 GO NVME
+
+**Mon serveur**
+HP EliteDesk 800 G2 SFF
+Processeur : Intel(R) Core(TM) i7-6700 CPU @ 3.40GHz (8 threads), 
+Mémoire : 32 Go DDR4 (32768 MB)
+Stockage : SSD 512 Go, SMART correct
+Clé USB : 8 Go
+
+### 
+
+
 
 2 imprimante 3D
 
