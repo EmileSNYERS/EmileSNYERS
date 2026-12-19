@@ -74,10 +74,13 @@ Le nucléaire, la conception 3D, les interfaces rétro et la science-fiction occ
 !cette page est en cours de construction! [02/08/2024] Projet mis en pause jusqu'à [12/12/2025]
 
 ### A Vaulx-enVelin :
+
 **Mon poste de travail**
+
 CPU : RAYEN 7 My RAM : 64 GO DDR4 3600MZ GPU : NIVEDA 3060 DISQUE : 1000 GO NVME
 
 **Mon serveur**
+
 HP EliteDesk 800 G2 SFF
 Processeur : Intel(R) Core(TM) i7-6700 CPU @ 3.40GHz (8 threads), 
 Mémoire : 32 Go DDR4 (32768 MB)
