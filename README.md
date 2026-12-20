@@ -93,6 +93,9 @@ HDD 4000 Go
 
 Clé USB : 8 Go
 
+Entre 2 et 3 autres serveurs seront prévus d'être déployés
+
+
 ### 
 
 
